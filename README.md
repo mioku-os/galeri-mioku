@@ -4,7 +4,6 @@ Aplikasi galeri foto dan video untuk Android. Ringan, tanpa iklan, tanpa interne
 
 ![Platform](https://img.shields.io/badge/platform-Android-3DDC84)
 ![Language](https://img.shields.io/badge/language-Java-orange)
-![License](https://img.shields.io/badge/license-MIT-blue)
 ![Version](https://img.shields.io/badge/version-1.0.0-informational)
 
 ## Ringkasan
@@ -47,14 +46,6 @@ Galeri Mioku menampilkan semua foto dan video di perangkat dalam satu tempat. Ap
 - Efek bisa dimatikan dan dipilih jenisnya lewat menu
 - Animasi sentuhan (tombol mengecil saat ditekan) yang bisa dimatikan
 
-## Tangkapan layar
-
-| Galeri | Menu | Pemutar video |
-|:---:|:---:|:---:|
-| ![Galeri](screenshots/galeri.jpg) | ![Menu](screenshots/menu.jpg) | ![Video](screenshots/video.jpg) |
-
-> Letakkan gambar di folder `screenshots/` dengan nama sesuai tabel di atas.
-
 ## Instalasi
 
 1. Buka halaman [Releases](../../releases)
@@ -85,7 +76,7 @@ Aplikasi ini **tidak** meminta izin internet.
 
 1. Clone repositori ini
    ```bash
-   git clone https://github.com/[USERNAME]/[NAMA_REPO].git
+   git clone https://github.com/mioku-os/galeri-mioku.git
    ```
 2. Buka proyek di Android Studio atau Code Assist IDE
 3. Pastikan file `mioku.png` ada di `app/src/main/res/drawable/`
@@ -131,20 +122,14 @@ app/src/main/
 - [ ] Informasi detail file
 - [ ] Pengaturan masa simpan Sampah per item
 
-## Kontribusi
+## Kontak
 
-Saran dan laporan bug dipersilakan lewat tab **Issues**. Untuk perubahan kode:
+Ada pertanyaan, saran fitur, atau menemukan bug? Hubungi lewat WhatsApp:
 
-1. Fork repositori ini
-2. Buat branch baru (`git checkout -b fitur-baru`)
-3. Commit perubahan (`git commit -m "Tambah fitur baru"`)
-4. Push ke branch (`git push origin fitur-baru`)
-5. Buka Pull Request
+**[Chat via WhatsApp](https://wa.me/818095777074)**
 
-## Lisensi
-
-Dirilis di bawah lisensi MIT. Lihat berkas [LICENSE](LICENSE) untuk detailnya.
+Saat melaporkan bug, sertakan tipe HP, versi Android, dan langkah yang dilakukan sebelum masalah muncul.
 
 ## Pembuat
 
-Dibuat oleh [NAMA_KAMU](https://github.com/[USERNAME]).
+Dibuat oleh [Mioku](https://github.com/mioku-os).
